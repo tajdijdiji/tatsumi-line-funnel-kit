@@ -1,0 +1,11 @@
+.env
+.env.*
+.mcp.json
+__pycache__/
+*.pyc
+.DS_Store
+output/
+out/
+notes/
+logs/
+line_funnel/

@@ -1,0 +1,543 @@
+{
+  "meta": {
+    "title": "AIで回すインスタ集客 6週間講座 LINE導線設計",
+    "name_token": "{{name}}",
+    "timezone": "+09:00"
+  },
+  "product": {
+    "seller": "みなと（架空）",
+    "name": "AIで回すインスタ集客 6週間講座",
+    "price": "98,000円（税込・架空）",
+    "target": "店舗や教室を1人で回していて、インスタの投稿が続かない人",
+    "pain": "投稿のネタと文章づくりに毎回1時間以上かかり、3日で止まる",
+    "goal": "AIに下書きを任せて、週3投稿を1日15分で続けられる状態を目指す",
+    "sales_url": "【申込URL】"
+  },
+  "bonus": {
+    "name": "1か月分の投稿ネタ30個＋AIへの指示文シート",
+    "format": "Googleスプレッドシート",
+    "keyword": "特典"
+  },
+  "events": {
+    "seminar": {
+      "title": "AIでインスタ投稿を15分で作る 無料オンライン講座",
+      "slots": [
+        "2026-12-05T21:00:00+09:00",
+        "2026-12-06T21:00:00+09:00",
+        "2026-12-07T21:00:00+09:00"
+      ],
+      "minutes": 90,
+      "join_url": "【セミナー参加URL】",
+      "signup_url": "【セミナー申込フォームURL】"
+    },
+    "consult": {
+      "enabled": true,
+      "minutes": 45,
+      "booking_url": "【個別相談の予約ページURL】",
+      "join_url": "【個別相談のURL】"
+    },
+    "deadline": "2026-12-12T23:59:00+09:00"
+  },
+  "funnel_map": [
+    {
+      "stage": "SNS",
+      "what": "Instagram、X の投稿・プロフィールから登録リンクへ"
+    },
+    {
+      "stage": "LINE登録",
+      "what": "経路ごとに別の登録リンク（またはQR）を用意し、流入タグを付ける"
+    },
+    {
+      "stage": "登録特典",
+      "what": "1か月分の投稿ネタ30個＋AIへの指示文シート をキーワード応答で渡す"
+    },
+    {
+      "stage": "教育ステップ",
+      "what": "3通の教育（勘違い→全体像→事例）"
+    },
+    {
+      "stage": "セミナー",
+      "what": "申込→着席リマインド→参加"
+    },
+    {
+      "stage": "個別相談",
+      "what": "セミナー後に案内→予約→着席リマインド"
+    },
+    {
+      "stage": "販売",
+      "what": "相談で合う人にだけ案内。締切は実際の締切だけを書く"
+    },
+    {
+      "stage": "購入後フォロー",
+      "what": "最初の1つをやってもらう→質問窓口→進み具合の確認"
+    }
+  ],
+  "tags": [],
+  "keyword_replies": [],
+  "rich_menu": {},
+  "sequences": [
+    {
+      "id": "A",
+      "name": "登録〜セミナー申込（教育）",
+      "base": "registered",
+      "audience_ratio": 1.0,
+      "stop_if_tags": [
+        "セミナー申込"
+      ],
+      "steps": [
+        {
+          "id": "A1",
+          "label": "登録直後：あいさつ＋登録特典の受け取り方",
+          "timing": {
+            "after_minutes": 0
+          },
+          "kind": "greeting",
+          "bubbles": [
+            {
+              "type": "text",
+              "text": "【本文：登録直後：あいさつ＋登録特典の受け取り方】"
+            }
+          ],
+          "add_tags": [
+            "登録済"
+          ]
+        },
+        {
+          "id": "A2",
+          "label": "10分後：自己紹介と、このLINEで届くもの",
+          "timing": {
+            "after_minutes": 10
+          },
+          "kind": "step",
+          "bubbles": [
+            {
+              "type": "text",
+              "text": "【本文：10分後：自己紹介と、このLINEで届くもの】"
+            }
+          ],
+          "add_tags": []
+        },
+        {
+          "id": "A3",
+          "label": "翌日 19:15：教育1 よくある勘違い",
+          "timing": {
+            "day": 1,
+            "at": "19:15"
+          },
+          "kind": "step",
+          "bubbles": [
+            {
+              "type": "text",
+              "text": "【本文：翌日 19:15：教育1 よくある勘違い】"
+            }
+          ],
+          "add_tags": []
+        },
+        {
+          "id": "A4",
+          "label": "2日後 19:15：教育2 やり方の全体像",
+          "timing": {
+            "day": 2,
+            "at": "19:15"
+          },
+          "kind": "step",
+          "bubbles": [
+            {
+              "type": "text",
+              "text": "【本文：2日後 19:15：教育2 やり方の全体像】"
+            }
+          ],
+          "add_tags": []
+        },
+        {
+          "id": "A5",
+          "label": "3日後 19:15：教育3 事例と、セミナーの案内",
+          "timing": {
+            "day": 3,
+            "at": "19:15"
+          },
+          "kind": "step",
+          "bubbles": [
+            {
+              "type": "text",
+              "text": "【本文：3日後 19:15：教育3 事例と、セミナーの案内】"
+            }
+          ],
+          "add_tags": []
+        },
+        {
+          "id": "A6",
+          "label": "4日後 12:15：セミナー案内（未申込のみ）",
+          "timing": {
+            "day": 4,
+            "at": "12:15"
+          },
+          "kind": "step",
+          "bubbles": [
+            {
+              "type": "text",
+              "text": "【本文：4日後 12:15：セミナー案内（未申込のみ）】"
+            }
+          ],
+          "add_tags": []
+        },
+        {
+          "id": "A7",
+          "label": "5日後 20:00：セミナー最後の案内（未申込のみ）",
+          "timing": {
+            "day": 5,
+            "at": "20:00"
+          },
+          "kind": "step",
+          "bubbles": [
+            {
+              "type": "text",
+              "text": "【本文：5日後 20:00：セミナー最後の案内（未申込のみ）】"
+            }
+          ],
+          "add_tags": []
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "セミナー申込〜着席",
+      "base": "seminar_start",
+      "audience_ratio": "seminar_signup_rate",
+      "stop_if_tags": [],
+      "steps": [
+        {
+          "id": "B1",
+          "label": "申込直後：申込完了＋日時＋入る方法",
+          "timing": {
+            "on_tag": "セミナー申込"
+          },
+          "kind": "step",
+          "bubbles": [
+            {
+              "type": "text",
+              "text": "【本文：申込直後：申込完了＋日時＋入る方法】"
+            }
+          ],
+          "add_tags": []
+        },
+        {
+          "id": "B2",
+          "label": "前日 20:00：前日リマインド＋事前の質問",
+          "timing": {
+            "day": -1,
+            "at": "20:00"
+          },
+          "kind": "step",
+          "bubbles": [
+            {
+              "type": "text",
+              "text": "【本文：前日 20:00：前日リマインド＋事前の質問】"
+            }
+          ],
+          "add_tags": []
+        },
+        {
+          "id": "B3",
+          "label": "当日 12:00：当日リマインド",
+          "timing": {
+            "day": 0,
+            "at": "12:00"
+          },
+          "kind": "step",
+          "bubbles": [
+            {
+              "type": "text",
+              "text": "【本文：当日 12:00：当日リマインド】"
+            }
+          ],
+          "add_tags": []
+        },
+        {
+          "id": "B4",
+          "label": "1時間前：あと1時間",
+          "timing": {
+            "before_minutes": 60
+          },
+          "kind": "step",
+          "bubbles": [
+            {
+              "type": "text",
+              "text": "【本文：1時間前：あと1時間】"
+            }
+          ],
+          "add_tags": []
+        },
+        {
+          "id": "B5",
+          "label": "10分前：参加URL",
+          "timing": {
+            "before_minutes": 10
+          },
+          "kind": "step",
+          "bubbles": [
+            {
+              "type": "text",
+              "text": "【本文：10分前：参加URL】"
+            }
+          ],
+          "add_tags": []
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "セミナー後〜個別相談の予約",
+      "base": "seminar_end",
+      "audience_ratio": "seminar_signup_rate",
+      "stop_if_tags": [
+        "面談予約"
+      ],
+      "steps": [
+        {
+          "id": "C1",
+          "label": "終了直後：お礼＋アーカイブ＋個別相談の案内",
+          "timing": {
+            "after_minutes": 0
+          },
+          "kind": "step",
+          "bubbles": [
+            {
+              "type": "text",
+              "text": "【本文：終了直後：お礼＋アーカイブ＋個別相談の案内】"
+            }
+          ],
+          "add_tags": []
+        },
+        {
+          "id": "C2",
+          "label": "翌日 19:15：個別相談で何をするか",
+          "timing": {
+            "day": 1,
+            "at": "19:15"
+          },
+          "kind": "step",
+          "bubbles": [
+            {
+              "type": "text",
+              "text": "【本文：翌日 19:15：個別相談で何をするか】"
+            }
+          ],
+          "add_tags": []
+        },
+        {
+          "id": "C3",
+          "label": "2日後 19:15：迷っている人へ（日程を決めるだけでよい）",
+          "timing": {
+            "day": 2,
+            "at": "19:15"
+          },
+          "kind": "step",
+          "bubbles": [
+            {
+              "type": "text",
+              "text": "【本文：2日後 19:15：迷っている人へ（日程を決めるだけでよい）】"
+            }
+          ],
+          "add_tags": []
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "name": "個別相談の着席リマインド",
+      "base": "consult_start",
+      "audience_ratio": "consult_rate",
+      "stop_if_tags": [],
+      "steps": [
+        {
+          "id": "D1",
+          "label": "予約直後：予約確定＋事前アンケート",
+          "timing": {
+            "on_tag": "面談予約"
+          },
+          "kind": "step",
+          "bubbles": [
+            {
+              "type": "text",
+              "text": "【本文：予約直後：予約確定＋事前アンケート】"
+            }
+          ],
+          "add_tags": []
+        },
+        {
+          "id": "D2",
+          "label": "前日 19:15：前日リマインド＋考えてきてほしい3つ",
+          "timing": {
+            "day": -1,
+            "at": "19:15"
+          },
+          "kind": "step",
+          "bubbles": [
+            {
+              "type": "text",
+              "text": "【本文：前日 19:15：前日リマインド＋考えてきてほしい3つ】"
+            }
+          ],
+          "add_tags": []
+        },
+        {
+          "id": "D3",
+          "label": "1時間前：あと1時間",
+          "timing": {
+            "before_minutes": 60
+          },
+          "kind": "step",
+          "bubbles": [
+            {
+              "type": "text",
+              "text": "【本文：1時間前：あと1時間】"
+            }
+          ],
+          "add_tags": []
+        },
+        {
+          "id": "D4",
+          "label": "10分前：参加URL",
+          "timing": {
+            "before_minutes": 10
+          },
+          "kind": "step",
+          "bubbles": [
+            {
+              "type": "text",
+              "text": "【本文：10分前：参加URL】"
+            }
+          ],
+          "add_tags": []
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "name": "販売（締切まで）",
+      "base": "deadline",
+      "audience_ratio": "consult_rate",
+      "stop_if_tags": [
+        "購入"
+      ],
+      "steps": [
+        {
+          "id": "E1",
+          "label": "締切2日前 19:15：申込の案内とよくある質問",
+          "timing": {
+            "day": -2,
+            "at": "19:15"
+          },
+          "kind": "step",
+          "bubbles": [
+            {
+              "type": "text",
+              "text": "【本文：締切2日前 19:15：申込の案内とよくある質問】"
+            }
+          ],
+          "add_tags": []
+        },
+        {
+          "id": "E2",
+          "label": "締切前日 19:15：締切の予告",
+          "timing": {
+            "day": -1,
+            "at": "19:15"
+          },
+          "kind": "step",
+          "bubbles": [
+            {
+              "type": "text",
+              "text": "【本文：締切前日 19:15：締切の予告】"
+            }
+          ],
+          "add_tags": []
+        },
+        {
+          "id": "E3",
+          "label": "締切当日 12:00：本日締切",
+          "timing": {
+            "day": 0,
+            "at": "12:00"
+          },
+          "kind": "step",
+          "bubbles": [
+            {
+              "type": "text",
+              "text": "【本文：締切当日 12:00：本日締切】"
+            }
+          ],
+          "add_tags": []
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "name": "購入後フォロー",
+      "base": "purchased",
+      "audience_ratio": "buy_rate",
+      "stop_if_tags": [],
+      "steps": [
+        {
+          "id": "F1",
+          "label": "購入直後：お礼＋最初にやること1つ",
+          "timing": {
+            "on_tag": "購入"
+          },
+          "kind": "step",
+          "bubbles": [
+            {
+              "type": "text",
+              "text": "【本文：購入直後：お礼＋最初にやること1つ】"
+            }
+          ],
+          "add_tags": []
+        },
+        {
+          "id": "F2",
+          "label": "翌日 19:15：つまずきやすい所と質問の窓口",
+          "timing": {
+            "day": 1,
+            "at": "19:15"
+          },
+          "kind": "step",
+          "bubbles": [
+            {
+              "type": "text",
+              "text": "【本文：翌日 19:15：つまずきやすい所と質問の窓口】"
+            }
+          ],
+          "add_tags": []
+        },
+        {
+          "id": "F3",
+          "label": "7日後 19:15：進み具合の確認",
+          "timing": {
+            "day": 7,
+            "at": "19:15"
+          },
+          "kind": "step",
+          "bubbles": [
+            {
+              "type": "text",
+              "text": "【本文：7日後 19:15：進み具合の確認】"
+            }
+          ],
+          "add_tags": []
+        }
+      ]
+    }
+  ],
+  "assumptions": {
+    "monthly_new_friends": 300,
+    "existing_friends": 400,
+    "broadcasts_per_month": 2,
+    "seminar_signup_rate": 0.3,
+    "consult_rate": 0.1,
+    "buy_rate": 0.03,
+    "example_registered_at": "2026-11-30T20:00:00+09:00",
+    "example_consult_at": "2026-12-09T20:00:00+09:00",
+    "example_purchased_at": "2026-12-10T21:00:00+09:00"
+  }
+}
